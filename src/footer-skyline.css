@@ -1,0 +1,13 @@
+/* Original Saudi skyline: restrained line work above the animated signature. */
+.footer-skyline{width:calc(100% + 4%);margin:12px -2% -25px;overflow:hidden;pointer-events:none;direction:ltr;contain:layout paint}
+.footer-skyline svg{display:block;width:100%;height:auto;max-height:320px}
+.footer-skyline svg>g>g{transform-origin:center bottom}
+@supports(animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  .footer-skyline svg>g>g{animation:saudi-skyline-arrive linear both;animation-timeline:view();animation-range:entry 5% cover 38%}
+  .footer-skyline .skyline-ground{animation-name:saudi-ground-arrive}
+ }
+}
+@keyframes saudi-skyline-arrive{from{opacity:.15;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}
+@keyframes saudi-ground-arrive{from{opacity:0}to{opacity:1}}
+@media(max-width:650px){.footer-skyline{width:100%;margin:15px 0 -5px}.footer-skyline svg{width:130%;max-width:none;margin-left:-15%;min-height:145px}}

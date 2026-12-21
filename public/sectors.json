@@ -1,0 +1,250 @@
+[
+  {
+    "title": "Technology & Software Development",
+    "short": "Technology & Software",
+    "tagline": "Software built around your business, not the other way round.",
+    "description": "Our core expertise. We take ideas from first workshop to live product, building secure, scalable software that Saudi organisations rely on every day.",
+    "image": "technology",
+    "services": [
+      {
+        "title": "Custom Software Development",
+        "body": "Enterprise systems, portals and business platforms designed and built to your exact workflows."
+      },
+      {
+        "title": "Web & Mobile App Development",
+        "body": "Native and cross-platform apps for iOS, Android and the web, from MVP to full-scale launch."
+      },
+      {
+        "title": "Artificial Intelligence & Automation",
+        "body": "AI assistants, intelligent document processing, predictive analytics and workflow automation that save time and cut cost."
+      },
+      {
+        "title": "UI/UX Design",
+        "body": "Research-led interface and experience design that makes complex systems simple to use."
+      },
+      {
+        "title": "Systems Integration",
+        "body": "Connecting ERPs, CRMs, payment gateways and government platforms into one seamless flow."
+      },
+      {
+        "title": "Cybersecurity Solutions",
+        "body": "Secure-by-design development, security assessments and protection for your applications and data."
+      },
+      {
+        "title": "Specialised Software",
+        "body": "Healthcare and medical software, GIS and geospatial applications, and game development."
+      },
+      {
+        "title": "Software Products & Licensing",
+        "body": "Ready-to-deploy Yellostack products, licensed on subscription or perpetual terms, plus resale and supply of leading software."
+      },
+      {
+        "title": "Trading & Supply",
+        "body": "Sourcing and supply of IT hardware and licensed software (including import), telecom and electronics, electrical, security and safety equipment, industrial and construction machinery, automotive parts, drones, and food and beverages, plus commercial agency for manufacturers."
+      }
+    ]
+  },
+  {
+    "title": "Construction & Contracting",
+    "short": "Construction & Contracting",
+    "tagline": "From groundwork to handover, delivered to spec.",
+    "description": "We deliver building, infrastructure and MEP works for government, commercial and residential projects, with quality and safety at every stage.",
+    "image": "construction",
+    "services": [
+      {
+        "title": "General Construction",
+        "body": "Residential, commercial, government and institutional buildings, including schools, hospitals and hotels, plus renovation of existing buildings."
+      },
+      {
+        "title": "Roads & Infrastructure",
+        "body": "Roads, streets, pavements, bridges, tunnels, railways and airport works, including repair and maintenance."
+      },
+      {
+        "title": "Utilities & Pipelines",
+        "body": "Water networks and stations, irrigation channels, electrical and telecom ducting, and oil and gas pipelines."
+      },
+      {
+        "title": "Site Works",
+        "body": "Demolition, excavation and levelling, foundations and site dewatering."
+      },
+      {
+        "title": "MEP & HVAC",
+        "body": "Electrical installations, plumbing, air-conditioning and refrigeration, gas, fire-fighting and solar systems, with ongoing maintenance."
+      },
+      {
+        "title": "Specialised Installations",
+        "body": "Elevators, escalators, automatic doors, insulation, central cleaning systems, racking and storage."
+      },
+      {
+        "title": "Finishing & Fit-Out",
+        "body": "Tiling, marble and stone, flooring, gypsum and ceilings, painting, glazing and façades, doors, windows, kitchens, décor and furniture installation."
+      },
+      {
+        "title": "Sports & Leisure Facilities",
+        "body": "Sports grounds, stadium works and swimming pools."
+      },
+      {
+        "title": "Construction Equipment Rental",
+        "body": "Construction and building equipment hire, with operator."
+      }
+    ]
+  },
+  {
+    "title": "Facility Management & Maintenance",
+    "short": "Facility Management",
+    "tagline": "Spotless, safe and running smoothly, every day.",
+    "description": "We keep buildings and sites in top condition, so you can focus on your core business.",
+    "image": "facilities",
+    "services": [
+      {
+        "title": "Building Maintenance",
+        "body": "Planned and reactive maintenance for commercial and government buildings."
+      },
+      {
+        "title": "Cleaning Services",
+        "body": "General, exterior and specialised cleaning, including windows, post-construction and government facilities."
+      },
+      {
+        "title": "Industrial Cleaning",
+        "body": "Cleaning of industrial machinery and equipment."
+      },
+      {
+        "title": "Pool & Grounds Care",
+        "body": "Swimming pool cleaning and maintenance, sports-field and golf-course upkeep."
+      },
+      {
+        "title": "Road Cleaning",
+        "body": "Street and road cleaning services."
+      },
+      {
+        "title": "Facility Management Software",
+        "body": "Our own CAFM/CMMS platform to plan, track and report on every maintenance task."
+      }
+    ]
+  },
+  {
+    "title": "Safety & Security Systems",
+    "short": "Safety & Security",
+    "tagline": "Protecting people, property and operations.",
+    "description": "We supply, install and maintain the safety and security systems that keep your sites compliant and protected.",
+    "image": "safety",
+    "services": [
+      {
+        "title": "Fire Safety Systems",
+        "body": "Fire alarm systems, fire-fighting equipment and fire-line piping, installation and maintenance."
+      },
+      {
+        "title": "Security Systems",
+        "body": "CCTV, access control and electronic security devices, installed and maintained."
+      },
+      {
+        "title": "Alarm Monitoring",
+        "body": "On-site and remote monitoring of intrusion and fire alarm systems."
+      },
+      {
+        "title": "Civil Defence Equipment",
+        "body": "Early-warning sirens and control centres, emergency-response equipment and personal protective equipment."
+      },
+      {
+        "title": "Traffic Safety Systems",
+        "body": "Installation and maintenance of traffic safety devices."
+      }
+    ]
+  },
+  {
+    "title": "Fleet & Equipment Rental",
+    "short": "Fleet & Equipment",
+    "tagline": "Flexible mobility and equipment, when and where you need it.",
+    "description": "We help organisations get the vehicles and equipment they need without the cost of ownership.",
+    "image": "fleet",
+    "services": [
+      {
+        "title": "Car Rental",
+        "body": "Passenger cars on daily, monthly and long-term rental, without driver."
+      },
+      {
+        "title": "Equipment Rental",
+        "body": "Motorised and construction equipment for projects of any size."
+      },
+      {
+        "title": "Fleet Tracking",
+        "body": "Live vehicle and asset tracking to keep your fleet visible and accountable."
+      },
+      {
+        "title": "Mobility Technology",
+        "body": "Booking platforms, fleet management systems and ride-sharing apps, built by our software team."
+      }
+    ]
+  },
+  {
+    "title": "Manpower Solutions",
+    "short": "Manpower Solutions",
+    "tagline": "Skilled people, ready when your project is.",
+    "description": "We provide qualified, compliant manpower to support projects and operations, on flexible temporary and project-based terms.",
+    "image": "people",
+    "services": [
+      {
+        "title": "Temporary Staffing",
+        "body": "Skilled and semi-skilled workforce for projects, peak periods and ongoing operations."
+      },
+      {
+        "title": "General Services Staff",
+        "body": "Support staff for facilities, sites and offices."
+      },
+      {
+        "title": "Technical Resources",
+        "body": "Developers, QA engineers and IT specialists for software and digital projects."
+      }
+    ]
+  },
+  {
+    "title": "Marketing, Media & Events",
+    "short": "Marketing, Media & Events",
+    "tagline": "Get seen, get remembered.",
+    "description": "We help brands reach their audience and run events that leave an impression.",
+    "image": "marketing",
+    "services": [
+      {
+        "title": "Marketing Services",
+        "body": "Digital marketing, campaigns and brand promotion on behalf of our clients."
+      },
+      {
+        "title": "Commercial Photography",
+        "body": "Professional photography for products, corporate and tourism content."
+      },
+      {
+        "title": "Aerial & Drone Photography",
+        "body": "Licensed drone and aerial imaging for projects, real estate and events."
+      },
+      {
+        "title": "Exhibitions & Conferences",
+        "body": "End-to-end organisation and management of exhibitions, conferences and corporate events."
+      }
+    ]
+  },
+  {
+    "title": "Business Support Services",
+    "short": "Business Support",
+    "tagline": "The paperwork handled, so you can get on with business.",
+    "description": "",
+    "image": "business",
+    "services": [
+      {
+        "title": "Government Transaction Services",
+        "body": "Follow-up and processing of government transactions (PRO services)."
+      },
+      {
+        "title": "Trademark Registration",
+        "body": "Registering and protecting your brand."
+      },
+      {
+        "title": "Revenue Cycle Management",
+        "body": "Billing, claims and collections support, especially for healthcare providers."
+      },
+      {
+        "title": "Document Services",
+        "body": "Copying, printing and document preparation."
+      }
+    ]
+  }
+]

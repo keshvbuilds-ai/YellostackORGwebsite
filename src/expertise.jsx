@@ -1,0 +1,14 @@
+import React,{useState,useEffect,useRef} from 'react';
+import {createRoot} from 'react-dom/client';
+import {motion,AnimatePresence,MotionConfig} from 'framer-motion';
+import {expertise} from './expertise-data.js';
+
+function Explorer(){
+ const [selected,setSelected]=useState(0),[paused,setPaused]=useState(document.body.classList.contains('motion-paused'));
+ const buttons=useRef([]);const item=expertise[selected];
+ useEffect(()=>{const observer=new MutationObserver(()=>setPaused(document.body.classList.contains('motion-paused')));observer.observe(document.body,{attributes:true,attributeFilter:['class']});return()=>observer.disconnect()},[]);
+ const duration=paused?0:.45;
+ function keyTab(e,i){let next;if(e.key==='ArrowRight')next=(i+1)%expertise.length;if(e.key==='ArrowLeft')next=(i+expertise.length-1)%expertise.length;if(e.key==='Home')next=0;if(e.key==='End')next=expertise.length-1;if(next!==undefined){e.preventDefault();setSelected(next);buttons.current[next].focus()}}
+ return <MotionConfig reducedMotion="user"><div className="expertise-tabs" role="tablist" aria-label="Explore our technology expertise">{expertise.map((x,i)=><button key={x.id} ref={el=>buttons.current[i]=el} id={'tab-'+x.id} role="tab" aria-selected={i===selected} aria-controls="expertise-panel" tabIndex={i===selected?0:-1} onKeyDown={e=>keyTab(e,i)} onClick={()=>setSelected(i)}>{i===selected&&<motion.span className="tab-active" layoutId={paused?undefined:'active-expertise'} transition={paused?{duration:0}:{type:'spring',stiffness:350,damping:32}}/>}<span>{x.label}</span><span aria-hidden="true">â†—</span></button>)}</div><div className="expertise-panel" id="expertise-panel" role="tabpanel" aria-labelledby={'tab-'+item.id} tabIndex={0}><AnimatePresence mode="wait" initial={false}><motion.div className="expertise-composition" key={item.id} initial={{opacity:0,y:paused?0:16}} animate={{opacity:1,y:0}} exit={{opacity:0,y:paused?0:-10}} transition={{duration}}><div className="expertise-visual"><img src={'/assets/'+item.image+'.webp'} alt="" loading="lazy" width="640" height="650"/><div className="expertise-orbit" aria-hidden="true"><i/><i/><i/><span>ys.</span></div><span className="visual-index">0{selected+1} / INTELLIGENCE, APPLIED.</span></div><div className="expertise-copy"><p className="eyebrow">TECHNOLOGY AT THE CORE / 0{selected+1}</p><h3>{item.title}</h3><p>{item.description}</p><ul>{item.services.slice(0,3).map(([name])=><li key={name}>{name}<span aria-hidden="true">+</span></li>)}</ul><div className="expertise-tags">{item.tags.map(tag=><span key={tag}>{tag}</span>)}</div><a className="text-link" href={'/expertise/#'+item.id}>Explore this expertise <span aria-hidden="true">â†—</span></a></div></motion.div></AnimatePresence></div></MotionConfig>
+}
+export function mountExplorer(node){createRoot(node).render(<Explorer/>)}

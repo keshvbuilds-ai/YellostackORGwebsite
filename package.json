@@ -1,0 +1,26 @@
+{
+  "name": "yellostack-org",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "predev": "node build.mjs",
+    "check": "node scripts/verify-site.mjs",
+    "check:seo": "node scripts/verify-seo.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.2",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}

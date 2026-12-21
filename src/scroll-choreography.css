@@ -1,0 +1,41 @@
+.reading-word{display:inline-block;white-space:nowrap}.reading-char{display:inline-block}
+.studio-about.is-reading{width:100%;max-width:none;min-height:0;height:calc(100svh - 88px);padding:8vh max(7%,calc((100vw - 1070px)/2));grid-template-columns:155px 1fr;gap:7%;align-content:center;background:radial-gradient(ellipse at 0% 25%,#ffc00015,transparent 70%),#fff}
+.is-reading .studio-about-copy h2,.is-reading .studio-about-copy>p{font-size:clamp(21px,2vw,29px);line-height:1.7;letter-spacing:-.8px;margin-bottom:24px}
+.is-reading .studio-about-copy>p{color:#111}
+.is-depth-scene.studio-depth{background:radial-gradient(ellipse at 60% 35%,#ffc00020,transparent 65%),#fff;min-height:0;height:calc(100svh - 88px)}
+.is-depth-scene .depth-collage{perspective:1000px;perspective-origin:50% 50%;transform-style:preserve-3d;z-index:1}
+.is-depth-scene .depth-card{left:50%;top:50%;right:auto;bottom:auto;width:25vw;height:27vh;margin-left:-12.5vw;margin-top:-13.5vh;border:5px solid #fff;border-radius:20px;box-shadow:0 15px 50px #1112;will-change:transform,opacity}
+.is-depth-scene .depth-card:nth-child(3n){width:19vw;height:32vh;margin-left:-9.5vw;margin-top:-16vh}
+.is-depth-scene .depth-card img{filter:saturate(.6)}
+.is-depth-scene .depth-copy{z-index:2;max-width:530px;background:radial-gradient(ellipse,#fff 25%,#ffffffd9 55%,transparent 72%);padding:60px 35px;pointer-events:auto}
+.is-depth-scene .depth-copy h2{font-size:48px;letter-spacing:-2.5px}
+.is-depth-scene .depth-copy p{color:#666;font-size:14px}
+.depth-card:nth-child(n+7){display:none}.is-depth-scene .depth-card:nth-child(n+7){display:block}
+.in-dark-scene .site-header.apolo-header,.in-dark-scene .site-header.apolo-header.scrolled{background:#111e!important;color:#fff;backdrop-filter:blur(12px)}
+.in-dark-scene .site-header .brand{color:#fff}.in-dark-scene .site-header .studio-nav{background:#ffffff0a;color:#bbb}.in-dark-scene .site-header .studio-nav>a{color:#bbb}.in-dark-scene .site-header .studio-nav>a[aria-current]{color:#111!important}.in-dark-scene .menu-trigger{color:#fff}.in-dark-scene .menu-trigger b{background:#fff}.in-dark-scene .motion-toggle{color:#fff;border-color:#fff5}
+.in-dark-scene .site-header .brand-symbol{mix-blend-mode:normal}
+.is-presenting .studio-services-heading h2{max-width:490px}
+.is-presenting .studio-service-position>span{transition:background .2s}
+.is-presenting .studio-service-slide:after{display:none!important}
+.is-presenting .studio-service-slide{background:transparent;border-radius:0}
+@media(min-width:360px) and (max-width:699px) and (min-height:760px){
+ .studio-about.is-reading{height:calc(100svh - 78px);padding:35px 7%;display:flex;flex-direction:column;justify-content:center;gap:24px}
+ .is-reading .studio-about-copy h2,.is-reading .studio-about-copy>p{font-size:19px;line-height:1.65;letter-spacing:-.55px;margin-bottom:20px}
+ .is-reading .studio-about-copy .studio-pill{margin-top:0}
+ .studio-services.is-presenting{height:calc(100svh - 78px);min-height:0;padding:22px 0}
+ .is-presenting .studio-services-inner{width:86%;display:flex;flex-direction:column;gap:18px;height:100%}
+ .is-presenting .studio-services-heading h2{font-size:30px;letter-spacing:-1.5px;line-height:1.1;margin-top:16px;max-width:360px}
+ .is-presenting .studio-service-stage{display:block;position:relative;order:2;height:clamp(140px,24svh,230px);min-height:0;flex-shrink:0;top:auto;border-radius:16px}
+ .is-presenting .studio-service-copy{order:3;height:auto;min-height:235px;align-self:stretch;flex:1}
+ .is-presenting .studio-service-slide{padding:0;border:0}
+ .is-presenting .studio-service-slide h3{font-size:19px;margin:12px 0}
+ .is-presenting .studio-service-slide p{font-size:12px;line-height:1.65;margin-bottom:12px}
+ .is-presenting .studio-service-slide ul{display:none}
+ .is-presenting .studio-service-slide>a{font-size:11px;padding:8px 0}
+ .is-presenting .studio-service-art{display:grid;position:absolute;min-height:0}
+ .is-presenting .art-core{scale:.48}
+ .is-presenting .studio-service-art>span{display:none}
+ .is-presenting .studio-service-position{bottom:0;left:0}
+}
+@media(prefers-reduced-motion:reduce){.reading-char{color:inherit!important;opacity:1!important;transform:none!important}}
+.motion-paused .reading-char{color:inherit!important;opacity:1!important;transform:none!important}
