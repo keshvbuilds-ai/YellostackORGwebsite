@@ -1,3 +1,2 @@
-import {gsap} from 'gsap';
-import {ScrollTrigger} from 'gsap/ScrollTrigger';
-export function initOrganisationHero(){const hero=document.querySelector('.organisation-hero');if(!hero)return;gsap.registerPlugin(ScrollTrigger);const media=gsap.matchMedia();media.add('(prefers-reduced-motion: no-preference)',()=>{const layers=hero.querySelectorAll('.org-stack-layer');gsap.from(layers,{y:i=>(i-1)*25,opacity:0,duration:1.6,stagger:.12,ease:'power3.out'});gsap.to(layers,{y:i=>(1-i)*65,x:i=>(i-1)*24,rotation:i=>(i-1)*5,ease:'none',scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:1.3}});gsap.to('.org-hero-halo',{scale:1.12,opacity:.65,duration:4,yoyo:true,repeat:-1,ease:'sine.inOut'});});return()=>media.revert();}
+import {initPlusField} from './plus-field.js';
+export function initOrganisationHero(){const hero=document.querySelector('.organisation-hero');if(!hero)return;return initPlusField(hero)}
