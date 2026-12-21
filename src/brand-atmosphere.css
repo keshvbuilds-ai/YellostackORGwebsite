@@ -1,0 +1,26 @@
+.inner-page[data-page] .page-hero{background:radial-gradient(ellipse at 95% 10%,#ffce0059,transparent 54%),radial-gradient(ellipse at 0% 100%,#24291c12,transparent 55%),linear-gradient(120deg,#fff 25%,#faf9ed 72%,#fff2b7);border-bottom:1px solid #e9e4cf}
+.inner-page .sector-hero{background:radial-gradient(ellipse at 100% 15%,#ffd42e55,transparent 60%),linear-gradient(135deg,#fff,#f4f4ed)}
+.inner-page .page-hero:before{opacity:.35}
+.inner-hero-image{box-shadow:0 18px 50px #34321b12;border:1px solid #ffffff80}
+.company-hero-logo{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#fff,#fff9dc);padding:24px}
+.company-hero-logo .brand{direction:ltr;color:#161815;font-size:clamp(32px,3.6vw,58px);gap:12px;max-width:none;white-space:nowrap;letter-spacing:-.055em}
+.company-hero-logo .brand-symbol{width:70px;height:88px;flex:0 0 70px;overflow:hidden}
+.company-hero-logo .brand-symbol img{width:204px;height:88px;max-width:none;object-fit:fill;object-position:left}
+.company-hero-logo .brand small{display:none}.company-hero-logo .brand sup{font-size:12px}
+@media(max-width:699px){.company-hero-logo .brand{font-size:34px;gap:9px}.company-hero-logo .brand-symbol{width:48px;height:60px;flex-basis:48px}.company-hero-logo .brand-symbol img{width:140px;height:60px}}
+.hero-sector-collage{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:5px;aspect-ratio:1.65;background:#ffcf19}.hero-sector-collage img:first-child{grid-row:1/3}.hero-sector-collage img{min-height:0;min-width:0}
+.org-journey{background:radial-gradient(ellipse at 95% 10%,#73601b44,transparent 55%),linear-gradient(120deg,#111310,#24251d);border-top:1px solid #d3b33840}
+.org-journey.is-slideshow{min-height:0;height:auto}
+.is-slideshow .org-journey-window{overflow:hidden;scroll-snap-type:none}
+.is-slideshow .org-journey-track{display:grid;transform:none!important;gap:0}
+.is-slideshow .org-journey-slide{grid-area:1/1;visibility:hidden;pointer-events:none;opacity:0;min-width:0}
+.is-slideshow .org-journey-slide.is-current{visibility:visible;opacity:1;pointer-events:auto}
+.is-slideshow .org-journey-slide figure{height:clamp(300px,30vw,470px)}
+.org-journey-controls .journey-playback{font-size:13px;border-color:#d7b63a80;color:#ffd121}
+.org-journey-controls button:focus-visible{outline:2px solid #ffd121;outline-offset:4px}
+.org-journey-progress i{transition:transform .8s ease}
+[dir=rtl] .org-journey-progress i{transform-origin:right}
+.inner-page .contact-band{background:radial-gradient(ellipse at 100% 0%,#fff4bc,transparent 60%),linear-gradient(125deg,#ffd000,#ffe264)}
+.inner-page .profile-download{background:radial-gradient(ellipse at 0% 100%,#ffdb4070,transparent 55%),linear-gradient(130deg,#eeefe7,#fafaf5)}
+@media(max-width:699px){.is-slideshow .org-journey-slide figure{height:260px;min-height:260px}.is-slideshow .org-journey-slide{align-content:start}.org-journey-heading{margin-bottom:24px}.org-journey-controls{gap:12px}.inner-page[data-page] .page-hero{background:radial-gradient(ellipse at 100% 0%,#ffd00045,transparent 65%),linear-gradient(#fffefa,#f5f3e6)}}
+@media(prefers-reduced-motion:reduce){.org-journey-progress i{transition:none}}

@@ -11,5 +11,5 @@ if(dirname(output)!==process.cwd()||basename(output)!=='dist')throw new Error('R
 rmSync(output,{recursive:true,force:true});mkdirSync(output,{recursive:true});
 for(const name of ['index.html','404.html','site.js','site.css','sectors.json','routes.json','robots.txt','sitemap.xml','company','sectors','approach','contact','expertise','chunks'])cpSync(`public/${name}`,`dist/${name}`,{recursive:true});
 mkdirSync('dist/assets',{recursive:true});
-for(const name of readdirSync('public/assets').filter(name=>name.endsWith('.webp')||name.endsWith('.webm')||name.startsWith('product-')&&name.endsWith('.svg')||name==='logo.png'||name==='social-cover.png'||name==='social-cover.svg'||name==='logo-motion.mp4'||name==='yellostack-profile-2026.pdf'))cpSync(`public/assets/${name}`,`dist/assets/${name}`);
+for(const name of readdirSync('public/assets').filter(name=>name==='yellostack-building.jpeg'||name.endsWith('.webp')||name.endsWith('.webm')||name.startsWith('product-')&&name.endsWith('.svg')||name==='logo.png'||name==='social-cover.png'||name==='social-cover.svg'||name==='logo-motion.mp4'||name==='yellostack-profile-2026.pdf'))cpSync(`public/assets/${name}`,`dist/assets/${name}`);
 console.log('Production site built in dist/: 14 pages + 404, WebP photography, native sticky scenes.');

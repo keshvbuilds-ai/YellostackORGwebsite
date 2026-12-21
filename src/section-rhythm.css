@@ -1,0 +1,23 @@
+/* Shared breathing room between independent content sections. */
+:root{--section-gap:clamp(42px,5vw,80px)}
+.inner-page main{display:flow-root}
+.inner-page main>section:not(:first-child){margin-block-start:var(--section-gap)}
+.inner-page main>.contact-band{margin-block:var(--section-gap);clear:both}
+.inner-page .page-hero{padding-bottom:65px}
+.inner-page .page-hero-grid{align-items:center;gap:8%;grid-template-columns:1.15fr 1fr}
+.inner-page .page-hero-support{max-width:none}
+.inner-page .page-hero-support>p{max-width:570px}
+.inner-hero-image{margin:26px 0 22px;overflow:hidden;border-radius:18px;aspect-ratio:1.9;background:#e9ebe3}
+.inner-hero-image img{display:block;width:100%;height:100%;object-fit:cover}
+[data-page=company] .inner-hero-image img{object-position:center 60%}
+.inner-page .studio-contact-intent{padding-bottom:24px}
+.inner-page .contact-page{padding-top:70px}
+.inner-page .profile-download{margin-bottom:0}
+.ex-capability-area{margin-top:var(--section-gap);display:flow-root}
+.ex-capability-area .ex-chapters{display:grid;gap:var(--section-gap);padding-top:var(--section-gap)}
+.ex-chapter{border-radius:24px;margin-inline:2%}
+.home .studio-company,.home .studio-engagement,.home .clients-section,.home .studio-contact{margin-block:var(--section-gap)}
+.home .studio-about{margin-top:var(--section-gap)}
+.inner-page .sector-hero+.sector-subnav{margin-top:24px}
+@media(max-width:1049px){.inner-page .page-hero-grid{gap:5%;grid-template-columns:1fr 1fr}.inner-page .page-hero h1{font-size:clamp(42px,5.5vw,66px)}}
+@media(max-width:699px){:root{--section-gap:36px}.inner-page .page-hero{padding-bottom:30px}.inner-page .page-hero-grid{grid-template-columns:1fr;gap:24px}.inner-page .page-hero h1{font-size:45px}.inner-hero-image{margin:22px 0;aspect-ratio:1.55;border-radius:14px}.inner-page .contact-page{padding-top:45px}.ex-chapter{margin-inline:0;border-radius:18px}.ex-capability-area .ex-chapters{padding-top:24px}.inner-page main>.contact-band{margin-block:40px}.inner-page .studio-contact-intent{padding-bottom:12px}}

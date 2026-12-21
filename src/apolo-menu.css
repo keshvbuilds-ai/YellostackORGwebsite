@@ -1,0 +1,21 @@
+/* Full-screen, four-column navigation inspired by the Apolo reference. */
+dialog.org-navigation.apolo-menu{padding:35px max(6vw,24px) 25px;background:linear-gradient(115deg,#10120ff0,#19180fe8 52%,#10120ff0)!important;color:#fff;backdrop-filter:blur(30px);text-align:start}
+.apolo-menu::backdrop{background:#080a08a8;backdrop-filter:blur(22px)}
+.apolo-menu-brand{flex:none;opacity:.85}.org-navigation.apolo-menu .brand{color:#fff!important}.apolo-menu .brand small{color:#aaa!important;border-color:#ffffff30!important}
+.apolo-menu-columns{width:min(1200px,100%);margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:50px;padding:65px 0 45px;flex:1;align-content:center}
+.apolo-menu .overlay-column h2{font-size:17px;line-height:1.4;font-weight:650;text-transform:uppercase;letter-spacing:.02em;margin:0 0 31px;color:#fff}
+.org-navigation.apolo-menu .overlay-column>a{display:block;width:auto;max-width:none;border:0;margin:0 0 19px;padding:0;color:#b9bbb7;font-size:15px;line-height:1.65;font-weight:400;letter-spacing:0;transform:none;transition:color .25s,translate .3s;text-decoration:none;overflow-wrap:anywhere}
+.org-navigation.apolo-menu .overlay-column>a:hover,.org-navigation.apolo-menu .overlay-column>a:focus-visible,.org-navigation.apolo-menu .overlay-column>a[aria-current]{color:#ffd000!important;translate:4px 0;text-decoration:none}
+.apolo-menu a:focus-visible,.apolo-menu button:focus-visible{outline:2px solid #ffd000;outline-offset:6px;border-radius:3px}
+.apolo-menu .apolo-menu-note{font-size:10px;color:#898d82;letter-spacing:1.4px;line-height:1.8;margin-top:38px}
+.org-navigation.apolo-menu .menu-search{flex:none;width:min(570px,100%);margin:0 auto 45px;padding:8px 25px;gap:20px;background:#050605b8;border:1px solid #ffffff15;border-radius:40px;min-height:60px;align-items:center}
+.org-navigation.apolo-menu .menu-search:focus-within{border-color:#ffd000}
+.org-navigation.apolo-menu .menu-search input{font-size:13px;color:#fff;padding:10px 0;min-width:0}.apolo-menu .menu-search input::placeholder{color:#b9bbb7}
+.org-navigation.apolo-menu .menu-search button{color:#f6f6f1;display:flex;align-items:center;padding:5px}
+.apolo-menu-close{display:flex;justify-content:center;padding:10px 0;flex:none}
+.org-navigation.apolo-menu .menu-close{color:#b9bbb7;background:none;border:0;padding:12px 20px;border-radius:0;gap:12px}.apolo-menu .menu-close:hover{color:#ffd000}.org-navigation.apolo-menu .menu-close i{font-size:24px}.org-navigation.apolo-menu .menu-close span{font-size:11px;letter-spacing:1px}
+html[dir=rtl] .apolo-menu .overlay-column>a:hover{translate:-4px 0}
+@media(min-width:1600px){.apolo-menu-columns{width:min(1400px,100%);gap:75px}.org-navigation.apolo-menu .overlay-column>a{font-size:17px;margin-bottom:23px}}
+@media(max-width:900px){.apolo-menu-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px;padding:45px 0}.apolo-menu .overlay-column h2{margin-bottom:20px}.apolo-menu-brand .brand{font-size:26px}.apolo-menu-close{position:fixed;inset-block-start:24px;inset-inline-end:20px;padding:0}.org-navigation.apolo-menu .menu-close{background:#151712;border:1px solid #ffffff30;border-radius:30px}.org-navigation.apolo-menu .menu-search{margin-bottom:15px}}
+@media(max-width:480px){dialog.org-navigation.apolo-menu{padding:25px 24px}.apolo-menu-columns{gap:30px 23px}.org-navigation.apolo-menu .overlay-column>a{font-size:13px;margin-bottom:16px}.apolo-menu .overlay-column h2{font-size:14px}.apolo-menu-brand .brand{font-size:22px}.apolo-menu-brand .brand small{display:none}.apolo-menu .apolo-menu-note{font-size:8px}.apolo-menu-close{inset-inline-end:12px;inset-block-start:20px}.org-navigation.apolo-menu .menu-close{padding:8px 12px}.org-navigation.apolo-menu .menu-close span{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.org-navigation.apolo-menu .overlay-column>a{transition:none}}

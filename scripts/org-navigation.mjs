@@ -1,6 +1,17 @@
+import {expertise} from '../src/expertise-data.js';
 export function organizationMenu(brand,sectors,slugs,esc,active=''){
- const links=[['','Home','/'],['company','Our company','/company/'],['sectors','All services','/sectors/'],['expertise','Technology expertise','/expertise/'],['approach','Our approach','/approach/'],['contact','Contact us','/contact/']];
- return `<dialog class="navigation-overlay org-navigation" id="main-nav" aria-label="Main navigation"><div class="overlay-top">${brand}<button class="menu-close" aria-label="Close menu"><span>CLOSE</span><i aria-hidden="true">&#215;</i></button></div><div class="org-menu-layout"><nav class="overlay-column org-menu-primary" aria-label="Primary navigation"><p>EXPLORE YELLOSTACK</p>${links.map(([key,label,href],i)=>`<a href="${href}" ${active===key?'aria-current="page"':''}><small aria-hidden="true">${String(i+1).padStart(2,'0')}</small><span>${label}</span><i aria-hidden="true">&#8599;</i></a>`).join('')}</nav><div class="org-menu-capabilities overlay-column"><div class="org-menu-heading"><p>CONNECTED CAPABILITIES</p><span aria-hidden="true">08</span></div><nav class="org-menu-sectors" aria-label="Our sectors">${sectors.map((s,i)=>`<a href="/sectors/${slugs[i]}/"><small aria-hidden="true">${String(i+1).padStart(2,'0')}</small><span>${esc(s.title)}</span><i aria-hidden="true">&#8599;</i></a>`).join('')}</nav><form class="menu-search" action="/sectors/#service-directory"><label for="menu-search-input" class="sr-only">Search services</label><input id="menu-search-input" name="q" type="search" placeholder="Find a service or capability" required><button type="submit" aria-label="Search services">&#8599;</button></form><a class="org-menu-contact" href="/contact/"><span>Start a conversation</span><i aria-hidden="true">&#8599;</i></a></div></div><div class="overlay-bottom"><span>SAUDI ROOTS. SHARED AMBITION.</span><a href="mailto:sales@yellostack.com">sales@yellostack.com</a><span>2017 — ${new Date().getFullYear()}</span></div></dialog>`;
+ const link=(href,label,key)=>`<a href="${href}" ${key===active?'aria-current="page"':''}>${esc(label)}</a>`;
+ return `<dialog class="navigation-overlay org-navigation apolo-menu" id="main-nav" aria-label="Main navigation" data-lenis-prevent>
+ <div class="apolo-menu-brand">${brand}</div>
+ <div class="apolo-menu-columns">
+ <nav class="overlay-column" aria-label="Company navigation"><h2>Yellostack</h2>${[['/','Home',''],['/company/','Our company','company'],['/sectors/','All services','sectors'],['/expertise/','Technology expertise','expertise'],['/approach/','Our approach','approach'],['/contact/','Contact us','contact']].map(([href,label,key])=>link(href,label,key)).join('')}</nav>
+ <nav class="overlay-column" aria-label="Our sectors"><h2>Our services</h2>${sectors.map((s,i)=>link('/sectors/'+slugs[i]+'/',s.title)).join('')}</nav>
+ <nav class="overlay-column" aria-label="Technology expertise"><h2>Our expertise</h2>${expertise.map(x=>link('/expertise/#'+x.id,x.label)).join('')}</nav>
+ <div class="overlay-column apolo-menu-connect"><h2>Let’s connect</h2>${link('/contact/','Start a conversation')}${link('/company/#company-story','Our story')}${link('/approach/#delivery-journey','How we deliver')}<a href="mailto:sales@yellostack.com">sales@yellostack.com</a><p class="apolo-menu-note">SAUDI ROOTS. SHARED AMBITION.</p></div>
+ </div>
+ <div class="menu-brand-signature"><span class="brand-symbol" aria-hidden="true"><img src="/assets/logo-small.webp" alt="" width="260" height="111"></span><p>One partner. Every possibility.</p></div>
+ <div class="apolo-menu-close"><button class="menu-close" aria-label="Close menu" autofocus><i aria-hidden="true">&#215;</i><span>CLOSE</span></button></div>
+ </dialog>`;
 }
 
 export function organizationSections(body,active){
@@ -10,3 +21,4 @@ export function organizationSections(body,active){
  const end=body.indexOf('</section>');
  return body.slice(0,end+10)+`<nav class="org-page-index" aria-label="On this page">${index.map(([,id,label],i)=>`<a href="#${id}"><small aria-hidden="true">0${i+1}</small><span>${label}</span><i aria-hidden="true">&#8595;</i></a>`).join('')}</nav>`+body.slice(end+10);
 }
+
